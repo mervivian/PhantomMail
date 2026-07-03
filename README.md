@@ -118,7 +118,7 @@ Just the the following command (UV) to launch a local LangGraph server, it will 
 uvx --refresh --from "langgraph-cli[inmem]" --with-editable . --python 3.13 langgraph dev
 ``` 
 ### Self Hosted
-Please check out the offical LangGraph documentation located [here](https://langchain-ai.github.io/langgraph/how-tos/deploy-self-hosted/).
+Please check out the official LangGraph documentation located [here](https://langchain-ai.github.io/langgraph/how-tos/deploy-self-hosted/).
 
 ### LangGraph Cloud
 Clone this repository, then login to LangSmith and deploy the project from there: https://langchain-ai.github.io/langgraph/cloud/quick_start/
